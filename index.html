@@ -1,4 +1,15 @@
-<!doctype html><html lang="en"><head><<link rel="icon" type="image/svg+xml" href="./favicon.svg">meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Campus TAP | Monitoring</title><link rel="stylesheet" href="style.css?v=2"><script defer src="dashboard.js?v=2"></script></head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Campus TAP | Monitoring</title>
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="stylesheet" href="style.css?v=2">
+    <script defer src="dashboard.js?v=2"></script>
+</head>
 <body><main><header><div><p class="eyebrow">NETWORK MEASUREMENT / OPERATIONS</p><h1>Campus TAP<span>.</span></h1><p class="muted">Log ingestion &amp; capture health</p></div><div class="right"><span id="health" class="pill">Loading</span><p id="updated" class="muted small"></p></div></header>
 <div id="error" role="alert" hidden></div><div class="toolbar"><label>Date <select id="day"></select></label><label>Capture history <select id="range"><option value="1">Selected day</option><option value="7">7 days to selected date</option><option value="30">30 days to selected date</option></select></label><span class="muted small">All times Pacific · PST / PDT</span></div>
 <section class="metrics"><article><p>Required completeness</p><strong id="complete">—</strong><small id="count"></small></article><article><p>Missing intervals</p><strong id="missing">—</strong><small id="other"></small></article><article><p>Latest capture loss</p><strong id="latest">—</strong><small id="latestTime"></small></article><article><p>Reporting workers</p><strong id="workers">—</strong><small>Unique peers in latest interval</small></article></section>
